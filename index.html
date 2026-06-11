@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Andrea Simioni — AI &amp; Full Stack Software Engineer</title>
+  <meta name="description" content="Andrea Simioni — AI &amp; Full Stack Software Engineer. Agentic RAG, machine learning, Azure cloud, scalable full-stack products. Italy." />
+  <meta name="author" content="Andrea Simioni" />
+  <link rel="canonical" href="https://andreasimioni.github.io/andrea-simioni-portfolio/" />
+
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Andrea Simioni — AI &amp; Full Stack Software Engineer" />
+  <meta property="og:description" content="I build intelligent cloud-native systems with AI, Azure and modern web technologies." />
+  <meta property="og:url"         content="https://andreasimioni.github.io/andrea-simioni-portfolio/" />
+  <meta name="twitter:card"       content="summary_large_image" />
+  <meta name="twitter:title"      content="Andrea Simioni — AI &amp; Full Stack Software Engineer" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<canvas class="neural-bg" id="neural-bg" aria-hidden="true"></canvas>
+<div class="neural-depth-overlay" aria-hidden="true"></div>
+
+<!-- ============================================================
+     MOBILE NAV (desktop: hidden)
+     ============================================================ -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <span class="mobile-nav-logo">Andrea Simioni</span>
+  <div class="mobile-nav-actions">
+    <button class="sidebar-theme" data-theme-toggle aria-label="Toggle theme">☀️</button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-label="Navigation">
+  <a href="#intro">Intro</a>
+  <a href="#about">About</a>
+  <a href="#expertise">Expertise</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+  <div class="mobile-ctas">
+    <a href="CV-SIMIONI-2025-2.pdf" download="CV-SIMIONI-2025-2.pdf" class="btn btn-primary btn-sm">Download CV</a>
+    <a href="mailto:andreasimioni5@gmail.com" class="btn btn-outline btn-sm">Contact</a>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     SITE LAYOUT — sticky sidebar + scrollable main
+     ============================================================ -->
+<div class="layout">
+
+  <!-- SIDEBAR ------------------------------------------------ -->
+  <aside class="sidebar" aria-label="Sidebar navigation">
+    <div class="sidebar-profile">
+      <span class="sidebar-name">Andrea Simioni</span>
+      <p class="sidebar-role">AI &amp; Full Stack<br>Software Engineer</p>
+      <p class="sidebar-tagline">I build intelligent cloud-native systems that connect AI, data and product experience.</p>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Page sections">
+      <ul class="sidebar-nav-list">
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#creative">Creative</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="avail">
+        <span class="avail-dot" aria-hidden="true"></span>
+        Available for opportunities
+      </div>
+      <div class="sidebar-actions">
+        <a href="CV-SIMIONI-2025-2.pdf" download="CV-SIMIONI-2025-2.pdf" class="btn btn-primary btn-sm">
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 1v8M4 6l3 3 3-3M1 11v2h12v-2"/></svg>
+          Download CV
+        </a>
+        <a href="#contact" class="btn btn-outline btn-sm">Contact Me</a>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+        <div class="sidebar-socials">
+          <a href="mailto:andreasimioni5@gmail.com" class="social-link" aria-label="Email" title="Email">✉</a>
+          <a href="https://github.com/andreasimioni" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/andrea-simioni/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">in</a>
+          <a href="https://andreasimioni.github.io/andrea-simioni-portfolio/" target="_blank" rel="noopener noreferrer" class="social-link" title="Portfolio">↗</a>
+        </div>
+        <button class="sidebar-theme" data-theme-toggle aria-label="Toggle color theme">☀️</button>
+      </div>
+    </div>
+  </aside>
+
+
+  <!-- MAIN CONTENT ------------------------------------------- -->
+  <main class="main-content">
+
+    <!-- INTRO ------------------------------------------------ -->
+    <section id="intro" aria-label="Introduction">
+      <h1 class="intro-headline reveal">
+        AI &amp; Full Stack<br>Software Engineer.
+      </h1>
+      <p class="intro-sub reveal reveal-delay-1">
+        I design and build <strong>AI-powered applications</strong>, agentic RAG systems, data platforms and scalable full-stack products — using Azure, LLMs and modern web technologies. Based in Italy, working globally.
+      </p>
+      <div class="intro-ctas reveal reveal-delay-2">
+        <a href="#projects" class="btn btn-primary">
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="1" width="12" height="12" rx="2"/><path d="M4 7h6M7 4l3 3-3 3"/></svg>
+          View Projects
+        </a>
+        <a href="CV-SIMIONI-2025-2.pdf" download="CV-SIMIONI-2025-2.pdf" class="btn btn-outline">Download CV</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="intro-badges reveal reveal-delay-3">
+        <span class="intro-badge">AI Engineering</span>
+        <span class="intro-badge">Agentic RAG</span>
+        <span class="intro-badge">Azure Cloud</span>
+        <span class="intro-badge">Full Stack</span>
+        <span class="intro-badge">Data Science</span>
+        <span class="intro-badge">R&amp;D</span>
+        <span class="intro-badge">LangGraph</span>
+      </div>
+    </section>
+
+    <!-- IMPACT STRIP (full-bleed within main column) ---------- -->
+    <div class="impact-strip" aria-hidden="true">
+      <div class="impact-track">
+        <span class="impact-item"><span class="impact-sep"></span>AI &amp; Full Stack Engineer</span>
+        <span class="impact-item"><span class="impact-sep"></span>R&amp;D · Enterprise · B2C</span>
+        <span class="impact-item"><span class="impact-sep"></span>MSc Computer Engineering — 110/110</span>
+        <span class="impact-item"><span class="impact-sep"></span>Teaching Deep Learning &amp; AI</span>
+        <span class="impact-item"><span class="impact-sep"></span>Azure · LLMs · ML · Cloud-Native</span>
+        <span class="impact-item"><span class="impact-sep"></span>Agentic RAG · LangGraph · AI Foundry</span>
+        <span class="impact-item"><span class="impact-sep"></span>Italy — Open to Remote &amp; International</span>
+        <span class="impact-item"><span class="impact-sep"></span>AI &amp; Full Stack Engineer</span>
+        <span class="impact-item"><span class="impact-sep"></span>R&amp;D · Enterprise · B2C</span>
+        <span class="impact-item"><span class="impact-sep"></span>MSc Computer Engineering — 110/110</span>
+        <span class="impact-item"><span class="impact-sep"></span>Teaching Deep Learning &amp; AI</span>
+        <span class="impact-item"><span class="impact-sep"></span>Azure · LLMs · ML · Cloud-Native</span>
+        <span class="impact-item"><span class="impact-sep"></span>Agentic RAG · LangGraph · AI Foundry</span>
+        <span class="impact-item"><span class="impact-sep"></span>Italy — Open to Remote &amp; International</span>
+      </div>
+    </div>
+
+    <!-- ABOUT ----------------------------------------------- -->
+    <section id="about" aria-label="About">
+      <div class="sec-label reveal"><span class="sec-num">01</span>About</div>
+      <div class="about-text">
+        <h2 class="reveal reveal-delay-1">Engineering intelligence.<br>Designing impact.</h2>
+        <p class="reveal reveal-delay-2" style="margin-top:16px;">
+          I'm an AI and Full Stack Software Engineer specialized in developing innovative solutions, proof-of-concepts and data integration systems. My work connects machine learning, generative AI, cloud platforms, automation and modern web development within R&amp;D and enterprise contexts.
+        </p>
+        <p class="reveal reveal-delay-3" style="margin-top:12px;">
+          Currently at <strong style="color:var(--text);font-weight:500;">Sintra Digital Business</strong> (Arezzo, Italy), I build AI-powered products end-to-end — from ideation and prototyping to production deployment on Azure. I also mentor students and lecture on deep learning and AI at major Italian universities and Microsoft HQ Rome.
+        </p>
+        <div class="about-stats reveal reveal-delay-4">
+          <div class="about-stat">
+            <span class="about-stat-num">4+</span>
+            <span class="about-stat-label">Years in R&amp;D</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-num">110</span>
+            <span class="about-stat-label">MSc grade / 110</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-num">3+</span>
+            <span class="about-stat-label">Universities as lecturer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE ------------------------------------------- -->
+    <section id="expertise" aria-label="Expertise">
+      <div class="sec-label reveal"><span class="sec-num">02</span>Expertise</div>
+      <div class="section-header">
+        <h2 class="reveal reveal-delay-1">Where AI meets<br>full-stack engineering.</h2>
+        <p class="reveal reveal-delay-2">Six deep competency areas spanning the full product lifecycle.</p>
+      </div>
+      <div class="expertise-grid">
+        <article class="exp-card reveal" aria-label="AI and Machine Learning">
+          <span class="exp-card-icon" aria-hidden="true">🤖</span>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>End-to-end ML pipelines for churn prediction, forecasting and customer segmentation. Neural networks and ensemble models on real business data.</p>
+          <div class="exp-card-tags">
+            <span class="tag">TensorFlow</span><span class="tag">PyTorch</span>
+            <span class="tag">Scikit-Learn</span><span class="tag">Azure AutoML</span><span class="tag">imblearn</span>
+          </div>
+        </article>
+        <article class="exp-card reveal reveal-delay-1" aria-label="Generative AI and Agents">
+          <span class="exp-card-icon" aria-hidden="true">🧠</span>
+          <h3>Generative AI &amp; Agents</h3>
+          <p>Private LLM deployments, agentic RAG architectures and AI agent systems for enterprise knowledge workflows, with deep prompt engineering expertise.</p>
+          <div class="exp-card-tags">
+            <span class="tag tag-accent">LangGraph</span><span class="tag tag-accent">Azure AI Foundry</span>
+            <span class="tag tag-accent">Copilot Studio</span><span class="tag">RAG</span>
+          </div>
+        </article>
+        <article class="exp-card reveal reveal-delay-2" aria-label="Full-Stack Engineering">
+          <span class="exp-card-icon" aria-hidden="true">⚡</span>
+          <h3>Full-Stack Engineering</h3>
+          <p>Scalable cloud-native apps on REST APIs, microservices and event-driven architectures. OAuth, CI/CD and Shopify/B2C integrations.</p>
+          <div class="exp-card-tags">
+            <span class="tag">.NET</span><span class="tag">Node.js</span>
+            <span class="tag">React</span><span class="tag">Vue</span><span class="tag">NestJS</span><span class="tag">FastAPI</span>
+          </div>
+        </article>
+        <article class="exp-card reveal reveal-delay-1" aria-label="Cloud and DevOps">
+          <span class="exp-card-icon" aria-hidden="true">☁️</span>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Cloud automation platforms on Azure Kubernetes with Key Vault, Service Bus, Container Registry and CI/CD pipeline management.</p>
+          <div class="exp-card-tags">
+            <span class="tag">Azure</span><span class="tag">Kubernetes</span>
+            <span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Key Vault</span>
+          </div>
+        </article>
+        <article class="exp-card reveal reveal-delay-2" aria-label="Data and Analytics">
+          <span class="exp-card-icon" aria-hidden="true">📊</span>
+          <h3>Data &amp; Analytics</h3>
+          <p>BI dashboards integrating ML outputs — clustering, RFM, AutoML forecasting — with Power BI and Azure Functions for data-driven decisions.</p>
+          <div class="exp-card-tags">
+            <span class="tag">Power BI</span><span class="tag">Azure Functions</span>
+            <span class="tag">RFM</span><span class="tag">Clustering</span>
+          </div>
+        </article>
+        <article class="exp-card reveal reveal-delay-3" aria-label="Product and Innovation">
+          <span class="exp-card-icon" aria-hidden="true">🚀</span>
+          <h3>Product &amp; Innovation</h3>
+          <p>Rapid PoC development, enterprise consulting for Prada S.p.A., B2C and Shopify integrations, and experimentation with AI coding tools like Cursor.</p>
+          <div class="exp-card-tags">
+            <span class="tag">PoC</span><span class="tag">Enterprise</span>
+            <span class="tag">Shopify</span><span class="tag">Auth0</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE ------------------------------------------ -->
+    <section id="experience" aria-label="Professional experience">
+      <div class="sec-label reveal"><span class="sec-num">03</span>Experience</div>
+      <div class="experience-layout">
+        <div class="experience-meta reveal">
+          <p class="exp-company">Sintra Digital Business</p>
+          <p class="exp-role">AI &amp; Full Stack Software Engineer</p>
+          <p class="exp-period">Jul 2021 — Present</p>
+          <p class="exp-period" style="margin-top:2px;">Arezzo, Tuscany · Italy</p>
+          <span class="exp-status" style="margin-top:14px;display:inline-flex;">Active</span>
+          <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:5px;">
+            <span class="tag tag-accent">R&amp;D</span>
+            <span class="tag">Enterprise</span>
+            <span class="tag">B2C</span>
+          </div>
+        </div>
+        <div class="achievement-list">
+          <div class="achievement-item reveal reveal-delay-1">
+            <span class="achievement-icon" aria-hidden="true">🤖</span>
+            <div>
+              <h4>AI &amp; ML Solutions</h4>
+              <p>Churn prediction, sales forecasting and customer segmentation pipelines using neural networks, ensemble models and Azure AutoML on imbalanced datasets.</p>
+            </div>
+          </div>
+          <div class="achievement-item reveal reveal-delay-2">
+            <span class="achievement-icon" aria-hidden="true">🧠</span>
+            <div>
+              <h4>Agentic RAG Systems</h4>
+              <p>Private LLM architectures with agentic RAG and AI agents using Azure AI Foundry, Microsoft Copilot Studio and LangGraph for enterprise knowledge workflows.</p>
+            </div>
+          </div>
+          <div class="achievement-item reveal reveal-delay-1">
+            <span class="achievement-icon" aria-hidden="true">📊</span>
+            <div>
+              <h4>BI &amp; Analytics Dashboards</h4>
+              <p>Power BI dashboards with Azure Functions surfacing ML outputs — clustering, RFM, forecasting — for real-time business decision support.</p>
+            </div>
+          </div>
+          <div class="achievement-item reveal reveal-delay-2">
+            <span class="achievement-icon" aria-hidden="true">⚡</span>
+            <div>
+              <h4>Cloud-Native Applications</h4>
+              <p>Scalable web applications in .NET, React, Vue.js and Node.js with microservices, OAuth authentication, CI/CD pipelines and Shopify/B2C integrations.</p>
+            </div>
+          </div>
+          <div class="achievement-item reveal reveal-delay-1">
+            <span class="achievement-icon" aria-hidden="true">☁️</span>
+            <div>
+              <h4>Cloud Automation Platform</h4>
+              <p>Deployment and infrastructure management platform on Azure Kubernetes with CI/CD, Key Vault secrets and container registry workflows.</p>
+            </div>
+          </div>
+          <div class="achievement-item reveal reveal-delay-2">
+            <span class="achievement-icon" aria-hidden="true">🏛️</span>
+            <div>
+              <h4>Consulting &amp; Lecturing</h4>
+              <p>IT consulting for Prada S.p.A. I supervised theses and lectured on deep learning at University of Rome Tor Vergata, University of Pisa and Microsoft HQ Rome.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -------------------------------------------- -->
+    <section id="projects" aria-label="Featured projects">
+      <div class="sec-label reveal"><span class="sec-num">04</span>Projects</div>
+      <div class="section-header">
+        <h2 class="reveal reveal-delay-1">Selected work.</h2>
+        <p class="reveal reveal-delay-2">Click a row to expand project details.</p>
+      </div>
+      <div class="projects-list">
+
+        <div class="project-row reveal" role="button" tabindex="0" aria-expanded="false">
+          <span class="project-num">01</span>
+          <div class="project-info">
+            <p class="project-title">Agentic RAG Platform</p>
+            <p class="project-desc">Private LLM architecture with retrieval, orchestration and AI agents for enterprise knowledge management</p>
+            <div class="project-tags-inline">
+              <span class="tag">LLM</span><span class="tag tag-accent">RAG</span>
+              <span class="tag tag-accent">LangGraph</span><span class="tag">Azure AI Foundry</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-detail" role="region">
+          <div><p class="project-detail-label">Problem solved</p><p>Unstructured enterprise knowledge inaccessible at scale — teams couldn't query internal documents reliably.</p></div>
+          <div><p class="project-detail-label">Technical impact</p><p>End-to-end agentic pipeline: ingestion → vector retrieval → multi-step LLM orchestration → auditable, grounded outputs.</p></div>
+        </div>
+
+        <div class="project-row reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false">
+          <span class="project-num">02</span>
+          <div class="project-info">
+            <p class="project-title">Churn Prediction Pipeline</p>
+            <p class="project-desc">ML pipeline for highly imbalanced datasets with neural networks, ensemble models and feature selection</p>
+            <div class="project-tags-inline">
+              <span class="tag">Python</span><span class="tag">Neural Networks</span>
+              <span class="tag">imblearn</span><span class="tag">Scikit-Learn</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-detail" role="region">
+          <div><p class="project-detail-label">Problem solved</p><p>Standard classifiers defaulted to majority class on imbalanced data, missing actual churners with high business cost.</p></div>
+          <div><p class="project-detail-label">Technical impact</p><p>SMOTE resampling, covariance-driven feature selection and stacked ensemble — churn scores integrated into live BI dashboards.</p></div>
+        </div>
+
+        <div class="project-row reveal reveal-delay-2" role="button" tabindex="0" aria-expanded="false">
+          <span class="project-num">03</span>
+          <div class="project-info">
+            <p class="project-title">Forecasting &amp; Segmentation Analytics</p>
+            <p class="project-desc">Azure AutoML forecasting, RFM analysis and clustering surfaced in interactive Power BI dashboards</p>
+            <div class="project-tags-inline">
+              <span class="tag">Azure AutoML</span><span class="tag">Power BI</span>
+              <span class="tag">RFM</span><span class="tag">Clustering</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-detail" role="region">
+          <div><p class="project-detail-label">Problem solved</p><p>Fragmented customer data — business teams had no visibility into customer value distribution or future demand.</p></div>
+          <div><p class="project-detail-label">Technical impact</p><p>RFM matrix, k-means clustering and AutoML forecasts updated automatically via Azure Functions and surfaced in real-time BI.</p></div>
+        </div>
+
+        <div class="project-row reveal" role="button" tabindex="0" aria-expanded="false">
+          <span class="project-num">04</span>
+          <div class="project-info">
+            <p class="project-title">Cloud Automation Platform</p>
+            <p class="project-desc">Deployment and infrastructure management on Azure Kubernetes with CI/CD and Key Vault</p>
+            <div class="project-tags-inline">
+              <span class="tag">Azure</span><span class="tag tag-accent">Kubernetes</span>
+              <span class="tag">Docker</span><span class="tag">CI/CD</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-detail" role="region">
+          <div><p class="project-detail-label">Problem solved</p><p>Manual, error-prone Azure deployments across multiple environments with no centralized secret management.</p></div>
+          <div><p class="project-detail-label">Technical impact</p><p>GitOps workflows, Key Vault-integrated secret rotation, zero-downtime deployments and full observability.</p></div>
+        </div>
+
+        <div class="project-row reveal reveal-delay-1" role="button" tabindex="0" aria-expanded="false">
+          <span class="project-num">05</span>
+          <div class="project-info">
+            <p class="project-title">Full-Stack Enterprise Applications</p>
+            <p class="project-desc">Cloud-native apps on microservices, OAuth, event-driven pipelines — including consulting for Prada S.p.A.</p>
+            <div class="project-tags-inline">
+              <span class="tag">.NET</span><span class="tag">React</span>
+              <span class="tag">Vue.js</span><span class="tag">Azure</span><span class="tag">Auth0</span>
+            </div>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-detail" role="region">
+          <div><p class="project-detail-label">Problem solved</p><p>Legacy monoliths with fragile deployments, disconnected frontend/backend and no cloud scalability path.</p></div>
+          <div><p class="project-detail-label">Technical impact</p><p>Modular architectures with Shopify/B2C integrations, OAuth-based auth and automated CI/CD. Consulting for Prada S.p.A. (.NET, Angular).</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS ---------------------------------------------- -->
+    <section id="skills" aria-label="Technical skills">
+      <div class="sec-label reveal"><span class="sec-num">05</span>Stack</div>
+      <h2 class="reveal reveal-delay-1" style="margin-bottom:40px;">Technical stack.</h2>
+      <div class="skills-grid">
+        <div class="reveal">
+          <p class="skill-cat-label">Programming</p>
+          <div class="skill-chips">
+            <span class="skill-chip hi">Python</span><span class="skill-chip hi">TypeScript</span>
+            <span class="skill-chip hi">JavaScript</span><span class="skill-chip hi">C#</span>
+            <span class="skill-chip">PHP</span><span class="skill-chip">SQL</span>
+            <span class="skill-chip">Bash</span><span class="skill-chip">HTML</span>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="skill-cat-label">AI / ML</p>
+          <div class="skill-chips">
+            <span class="skill-chip hi">TensorFlow</span><span class="skill-chip hi">PyTorch</span>
+            <span class="skill-chip hi">Scikit-Learn</span><span class="skill-chip hi-accent">LangChain</span>
+            <span class="skill-chip hi-accent">Transformers</span><span class="skill-chip">Keras</span>
+            <span class="skill-chip">Pandas</span><span class="skill-chip">NumPy</span><span class="skill-chip">OpenCV</span>
+          </div>
+        </div>
+        <div class="reveal">
+          <p class="skill-cat-label">Backend &amp; Frontend</p>
+          <div class="skill-chips">
+            <span class="skill-chip hi">.NET</span><span class="skill-chip hi">Node.js</span>
+            <span class="skill-chip hi">React.js</span><span class="skill-chip hi">Vue.js</span>
+            <span class="skill-chip">NestJS</span><span class="skill-chip">Express</span><span class="skill-chip">FastAPI</span>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="skill-cat-label">Cloud &amp; DevOps</p>
+          <div class="skill-chips">
+            <span class="skill-chip hi-accent">Azure</span><span class="skill-chip hi">Kubernetes</span>
+            <span class="skill-chip hi">Docker</span><span class="skill-chip">Azure Functions</span>
+            <span class="skill-chip">Service Bus</span><span class="skill-chip">AI Foundry</span>
+            <span class="skill-chip">Key Vault</span><span class="skill-chip">CI/CD</span>
+          </div>
+        </div>
+        <div class="reveal">
+          <p class="skill-cat-label">Databases</p>
+          <div class="skill-chips">
+            <span class="skill-chip hi">PostgreSQL</span><span class="skill-chip hi">MySQL</span>
+            <span class="skill-chip hi">MongoDB</span><span class="skill-chip">Azure Storage</span>
+            <span class="skill-chip">Auth0</span><span class="skill-chip">Pimcore</span>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="skill-cat-label">BI &amp; Analytics</p>
+          <div class="skill-chips">
+            <span class="skill-chip hi">Power BI</span><span class="skill-chip">Google Data Studio</span>
+            <span class="skill-chip">Azure AutoML</span><span class="skill-chip">RFM Analysis</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION ------------------------------------------- -->
+    <section id="education" aria-label="Education">
+      <div class="sec-label reveal"><span class="sec-num">06</span>Education</div>
+      <h2 class="reveal reveal-delay-1" style="margin-bottom:32px;">Academic background.</h2>
+      <div class="edu-list">
+        <div class="edu-item reveal">
+          <div>
+            <p class="edu-degree-type">Master's Degree</p>
+            <h3>Computer Engineering</h3>
+            <p class="edu-institution" style="margin-top:4px;">Università degli Studi di Firenze</p>
+            <p class="edu-thesis">SAR image despeckling by means of deep learning methods.</p>
+          </div>
+          <span class="edu-grade">110/110</span>
+        </div>
+        <div class="edu-item reveal reveal-delay-1">
+          <div>
+            <p class="edu-degree-type">Executive Master</p>
+            <h3>Data Science, Big Data &amp; AI for Finance</h3>
+            <p class="edu-institution" style="margin-top:4px;">24ORE Business School</p>
+            <p class="edu-thesis">Stock price prediction using ARIMA models and dense neural networks on financial historical series.</p>
+            <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:5px;">
+              <span class="tag">ARIMA</span><span class="tag">CRISP-DM</span><span class="tag">Finance ML</span>
+            </div>
+          </div>
+          <div></div>
+        </div>
+        <div class="edu-item reveal reveal-delay-2" style="align-items:center;">
+          <div>
+            <p class="edu-degree-type">Course</p>
+            <h3>Business Plan: Translating an Idea into an Entrepreneurial Project</h3>
+            <p class="edu-institution" style="margin-top:4px;">SDA Bocconi — School of Management</p>
+          </div>
+          <div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEACHING -------------------------------------------- -->
+    <section id="teaching" aria-label="Teaching">
+      <div class="sec-label reveal"><span class="sec-num">07</span>Knowledge Sharing</div>
+      <div class="teaching-grid">
+        <div>
+          <h2 class="reveal reveal-delay-1">From engineering<br>to the classroom.</h2>
+          <p class="reveal reveal-delay-2" style="margin-top:14px;">I translate hands-on R&amp;D experience into structured academic content — supervising theses and delivering lectures on deep learning, LLMs and agentic solutions.</p>
+        </div>
+        <div class="venue-list reveal reveal-delay-2">
+          <div class="venue-row">
+            <span class="venue-icon-sm" aria-hidden="true">🏛️</span>
+            <div>
+              <p class="venue-name">University of Rome Tor Vergata</p>
+              <p class="venue-role-sm">Guest lecturer — Deep Learning &amp; AI Applications</p>
+            </div>
+          </div>
+          <div class="venue-row">
+            <span class="venue-icon-sm" aria-hidden="true">🏛️</span>
+            <div>
+              <p class="venue-name">University of Pisa</p>
+              <p class="venue-role-sm">Guest lecturer — Deep Learning &amp; AI Applications</p>
+            </div>
+          </div>
+          <div class="venue-row">
+            <span class="venue-icon-sm" aria-hidden="true">🏢</span>
+            <div>
+              <p class="venue-name">Microsoft Headquarters — Rome</p>
+              <p class="venue-role-sm">Speaker — AI &amp; Large Language Models</p>
+            </div>
+          </div>
+          <div class="venue-row">
+            <span class="venue-icon-sm" aria-hidden="true">🎓</span>
+            <div>
+              <p class="venue-name">Thesis Supervision</p>
+              <p class="venue-role-sm">Topics: Forecasting · RPA · LLM · Agentic Solutions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVE -------------------------------------------- -->
+    <section id="creative" aria-label="Creative side">
+      <div class="sec-label reveal"><span class="sec-num">08</span>Beyond Code</div>
+      <div class="creative-grid">
+        <div>
+          <h2 class="reveal reveal-delay-1">Creative systems.</h2>
+          <p class="reveal reveal-delay-2" style="margin-top:14px;">Engineering and creativity operate the same way — both require structure, iteration and an eye for what's essential. My background in music and photography shapes how I approach system design.</p>
+          <div style="margin-top:24px;" class="reveal reveal-delay-3">
+            <div class="waveform" aria-hidden="true">
+              <div class="wf-bar" style="height:12px"></div><div class="wf-bar" style="height:24px"></div>
+              <div class="wf-bar" style="height:32px"></div><div class="wf-bar" style="height:16px"></div>
+              <div class="wf-bar" style="height:36px"></div><div class="wf-bar" style="height:22px"></div>
+              <div class="wf-bar" style="height:38px"></div><div class="wf-bar" style="height:14px"></div>
+              <div class="wf-bar" style="height:30px"></div><div class="wf-bar" style="height:26px"></div>
+              <div class="wf-bar" style="height:20px"></div><div class="wf-bar" style="height:34px"></div>
+              <div class="wf-bar" style="height:16px"></div><div class="wf-bar" style="height:28px"></div>
+              <div class="wf-bar" style="height:33px"></div><div class="wf-bar" style="height:11px"></div>
+              <div class="wf-bar" style="height:29px"></div><div class="wf-bar" style="height:21px"></div>
+            </div>
+            <p style="font-size:0.65rem;color:var(--text-3);font-family:var(--mono);margin-top:6px;letter-spacing:0.08em;text-transform:uppercase;">Blame Rec · Techno / Ambient</p>
+          </div>
+        </div>
+        <div class="creative-items reveal reveal-delay-2">
+          <div class="creative-row">
+            <span class="creative-row-icon" aria-hidden="true">🎛️</span>
+            <div>
+              <p class="creative-row-title">Electronic Music</p>
+              <p class="creative-row-sub">I produce techno and ambient. I'm co-owner of Blame Rec, a record label promoting creative expression for new artists.</p>
+            </div>
+          </div>
+          <div class="creative-row">
+            <span class="creative-row-icon" aria-hidden="true">📷</span>
+            <div>
+              <p class="creative-row-title">Landscape Photography</p>
+              <p class="creative-row-sub">I capture natural environments — a discipline that trains composition, patience and the eye for detail.</p>
+            </div>
+          </div>
+          <div class="creative-row">
+            <span class="creative-row-icon" aria-hidden="true">🏋️</span>
+            <div>
+              <p class="creative-row-title">CrossFit &amp; Physical Training</p>
+              <p class="creative-row-sub">I've been training for 8+ years. Regular CrossFit practitioner. PADI Advanced Open Water Diver since 2009.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA ------------------------------------------------- -->
+    <div style="padding: 40px 0 0;">
+      <div class="recruiter-cta-box reveal">
+        <p class="cta-kicker">Open to opportunities</p>
+        <h2>Looking for an AI engineer who can<br>turn ideas into working systems?</h2>
+        <p>From proof-of-concept to production-ready architecture, I help teams build intelligent, scalable and reliable software.</p>
+        <div class="cta-btns">
+          <a href="#contact" class="btn btn-primary">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 3h12v9H1zM1 3l6 5 6-5"/></svg>
+            Contact me
+          </a>
+          <a href="CV-SIMIONI-2025-2.pdf" download="CV-SIMIONI-2025-2.pdf" class="btn btn-outline">Download CV</a>
+          <a href="https://andreasimioni.github.io/andrea-simioni-portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            Open Portfolio
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11L11 3M11 3H7M11 3v4"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT --------------------------------------------- -->
+    <section id="contact" aria-label="Contact">
+      <div class="sec-label reveal"><span class="sec-num">09</span>Contact</div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h2 class="reveal reveal-delay-1">Let's build<br>something great.</h2>
+          <p class="reveal reveal-delay-2">Whether it's a new project, a consulting opportunity or just a conversation — I'm always open.</p>
+          <div class="contact-links reveal reveal-delay-3">
+            <a href="CV-SIMIONI-2025-2.pdf" download="CV-SIMIONI-2025-2.pdf" class="contact-link-row" aria-label="Download CV">
+              <span class="contact-link-icon" aria-hidden="true">📄</span>
+              <div><p class="contact-link-label">CV</p><p class="contact-link-value">Download PDF</p></div>
+            </a>
+            <a href="mailto:andreasimioni5@gmail.com" class="contact-link-row" aria-label="Email">
+              <span class="contact-link-icon" aria-hidden="true">✉️</span>
+              <div><p class="contact-link-label">Email</p><p class="contact-link-value">andreasimioni5@gmail.com</p></div>
+            </a>
+            <a href="https://andreasimioni.github.io/andrea-simioni-portfolio/" target="_blank" rel="noopener noreferrer" class="contact-link-row" aria-label="Portfolio">
+              <span class="contact-link-icon" aria-hidden="true">🌐</span>
+              <div><p class="contact-link-label">Portfolio</p><p class="contact-link-value">andreasimioni.github.io</p></div>
+            </a>
+            <a href="https://github.com/andreasimioni" target="_blank" rel="noopener noreferrer" class="contact-link-row" aria-label="GitHub">
+              <span class="contact-link-icon" aria-hidden="true">💻</span>
+              <div><p class="contact-link-label">GitHub</p><p class="contact-link-value">github.com/andreasimioni</p></div>
+            </a>
+            <a href="https://www.linkedin.com/in/andrea-simioni/" target="_blank" rel="noopener noreferrer" class="contact-link-row" aria-label="LinkedIn">
+              <span class="contact-link-icon" aria-hidden="true">💼</span>
+              <div><p class="contact-link-label">LinkedIn</p><p class="contact-link-value">linkedin.com/in/andrea-simioni</p></div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form reveal reveal-delay-2">
+          <h3>Send a message</h3>
+          <form id="contact-form" action="https://formspree.io/f/mzdqayna" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Name</label>
+                <input type="text" id="f-name" name="name" placeholder="Your name" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" placeholder="your@email.com" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-subject">Subject</label>
+              <input type="text" id="f-subject" name="subject" placeholder="Project inquiry, consulting, collaboration…" />
+            </div>
+            <div class="form-group">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" placeholder="Tell me about your project or opportunity…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 7l10-5-3 5 3 5-10-5z"/></svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /main-content -->
+</div><!-- /layout -->
+
+
+<!-- FOOTER -------------------------------------------------- -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <p>© 2026 Andrea Simioni · Italy</p>
+    <nav class="footer-links" aria-label="Footer links">
+      <a href="#intro">Top</a>
+      <a href="#projects">Projects</a>
+      <a href="CV-SIMIONI-2025-2.pdf" download="CV-SIMIONI-2025-2.pdf">CV</a>
+      <a href="mailto:andreasimioni5@gmail.com">Email</a>
+      <a href="https://github.com/andreasimioni" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/andrea-simioni/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+    <p>I build intelligent systems, end to end.</p>
+  </div>
+</footer>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
